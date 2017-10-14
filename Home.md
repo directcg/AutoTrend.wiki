@@ -1,1 +1,1 @@
-Welcome to the AutoTrend wiki!
+欢迎来到汽车创新技术
